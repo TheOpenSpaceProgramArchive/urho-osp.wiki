@@ -1,5 +1,3 @@
-### Universe
-
 So far, the only code that defines a solar system in urho-osp is in `SystemOsp::debug_function("create_universe")` in OSP.cpp. SystemOsp is a singleton that is suppose to handle in-game functionality, and is initialized before loading starts. Create_universe is called when space is pressed in the construction scene. When called, an `Urho3D::Node` is created named "SolarSystem" that has an `osp::AstronomicalBody` component.
 
 AstronomicalBody inherits `osp::Satellite` which is a base class for anything orbiting or landed. AstronomicalBody differs by including planetary data, such as radius. SolarSystem is stored inside the "hidden scene" of SystemOsp.
