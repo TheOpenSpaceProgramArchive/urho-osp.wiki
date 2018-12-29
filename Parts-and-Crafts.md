@@ -91,4 +91,4 @@ Attachments can be used both in the editor and in-game; for example: generic bol
 OSP has "coupling methods," which defines the shape of the attachment. 3 Ideas exist so far:
  * Point - Typical way to stick two things together
  * Line - A long bar where other parts can be attached along its length. Also imagine hooking a rope to one of these during EVA.
- * Collider - Structural connection when this collider is in contact with another part. The attachment property goes into the collider itself.
+ * Collider - Structural connection when this collider is in contact with another part's collider. The attachment property goes into the collider itself. This usually means the node is both a collider and an attachment at the same time.
