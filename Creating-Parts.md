@@ -1,39 +1,46 @@
 This is a guide on how to create parts for a severely incomplete game. Although there might be some tips, this is not a modelling tutorial.
 
-**warning: incomplete and untested for newest blender, which has glTF exporter built-in**
-
 ### You will require:
 
  * A working urho-osp build
- * Blender
- * Blender official glTF exporter: https://github.com/KhronosGroup/glTF-Blender-Exporter
- * Some Knowledge on Blender, PBR, and glTF
+ * Blender 2.8
+
+In case Blender 2.8 is not usable, use the glTF exporter:
+https://github.com/KhronosGroup/glTF-Blender-Exporter
 
 ## Modelling
 
-Make something that looks decent. Feel free to use other tools.
+The only modelling guidelines for now, is to use metallic-roughness PBR materials, and try to keep the triangle count low.
 
-Use the cycles PBR nodes from by the glTF exporter, so textures are properly listed when exported.
+This model was slightly inspired by the XLR-11. It is made of multiple objects, and will feature multiple engine plumes to demonstrate flexibility.
 
-## Make it into an part recognised by OSP
+![unable to load image?](https://cdn.discordapp.com/attachments/325425508483465216/529549585778081792/unknown.png)
+
+## Make it recognisable by OSP
+
+Create an empty; prefer using a cone shape as it points forward. Move the empty to the apparent center of mass of the model, align the two, then set the empty as the parent of all the objects in the model. Give the empty a technical name, prefixed `part_`. This is the name it will be referred to in code.
+
+![unable to load image?](https://cdn.discordapp.com/attachments/325425508483465216/529637561610665986/Screenshot_2019-01-01_04-23-22.png)
+
+Add the following custom properties to the root empty. They should be self-explanatory:
+
+| Property name | DataType    | Example                         |
+|---------------|-------------|---------------------------------|
+| country       | String      | United States                   |
+| description   | String      | Elon's RP-1 powered Linear Beef |
+| manufacturer  | String      | SpaceX                          |
+| massdry       | Number (kg) | 22200                           |
+| name          | String      | Falcon 9 Block 4                |
+
+As simple as that, this can now exported into OSP without causing problems. It just doesn't do anything useful but increase mass. Also, it falls though everything as it has no colliders.
+
+### Colliders
 
 TODO
 
-Create an empty, and name it something that starts with "part_"
+### Adding functionality
 
-Move this empty to where you want the center of mass to be
-
-Parent the entire model into this empty.
-
-Add custom properties to this empty:
-
-| Property name | DataType | Example                         |
-|---------------|----------|---------------------------------|
-| country       | String   | United States                   |
-| description   | String   | Elon's RP-1 powered Linear Beef |
-| manufacturer  | String   | SpaceX                          |
-| massdry       | Number   | 22200                           |
-| name          | String   | Falcon 9 Block 4                |
+TODO
 
 ### Exporting
 
