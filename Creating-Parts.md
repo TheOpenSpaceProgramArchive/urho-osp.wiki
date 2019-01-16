@@ -51,6 +51,12 @@ In Blender, create a cube empty and name it something that starts with "col_" (t
 
 [[images/blender5.png]]
 
+Using 4 identical cylinders, and 1 large cylinder.
+
+[[images/screenshot2.png]]
+
+In-game with CollisionShapes drawn
+
 ### Adding functionality
 
 TODO
