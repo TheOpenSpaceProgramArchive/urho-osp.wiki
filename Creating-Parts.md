@@ -5,7 +5,7 @@ This is a guide on how to create parts for a severely incomplete game. Although 
  * A working urho-osp build
  * Blender 2.8
 
-In case Blender 2.8 is not usable, use the glTF exporter:
+In case Blender 2.8 is not usable, use the glTF exporter with a stable version:
 https://github.com/KhronosGroup/glTF-Blender-Exporter
 
 ## Modelling
@@ -17,10 +17,15 @@ This model was slightly inspired by the XLR-11. It is made of multiple objects, 
 [[images/blender0.png]]
 
 ## Make it recognisable by OSP
-
-Create an empty; prefer using a cone shape as it points forward. Move the empty to the apparent center of mass of the model, align the two, then set the empty as the parent of all the objects in the model. Give the empty a technical name, prefixed `part_`. This is the name it will be referred to in code.
+1. Add an empty object, prefer the Arrows display type.
+2. Position the empty to the center of mass of the model.
+3. Rotate the empty so that -Y points forward, and Z points up (Y arrow going out of the nozzle).
+4. Set the empty as the parent of all the objects in the model.
+5. Rename the empty to a technical name with the prefix `part_`. This is the name it will be referred to in code.
 
 [[images/blender1.png]]
+
+Note: The direction of the cone empty here is incorrect as the cone actually points backwards.
 
 Add the following custom properties to the root empty. They should be self-explanatory:
 
@@ -36,7 +41,7 @@ As simple as that, this can now exported into a .sturdy.gltf file.
 
 [[images/screenshot1.png]]
 
-### Colliders
+### Adding Colliders
 
 When brought to life as an OSP::Entity, the object just falls through the ground.
 
@@ -47,7 +52,7 @@ Supported shapes:
  * cylinder
  * TODO 
 
-In Blender, create a cube empty and name it something that starts with "col_" (there's no cylinder empty unfortunately). Add the `shape` custom property if needed. The axis of a cylinder collider points up like Blender cylinders, so it may help to parent a default cylinder to the empty just to help visualise. Rotate, translate, and scale the cube empty into place, and make sure it's parented to the root empty.
+In Blender, create a cube empty and name it something that starts with "col_" (there's no cylinder empty unfortunately). Add the `shape` custom property if needed. The axis of a cylinder collider points up (Z), so it may help to parent a cylinder mesh to the empty to help visualise. Rotate, translate, and scale the cube empty into place, and make sure it's also parented to the root empty.
 
 [[images/blender5.png]]
 
@@ -57,14 +62,59 @@ Using 4 identical cylinders, and 1 large cylinder.
 
 In-game with CollisionShapes drawn
 
-### Adding functionality
+### Making it apply thrust
+
+[link to a page on machines goes here]
+
+Use a Machine class to add functionality to parts. They are defined under the the "machines" custom property.
+
+The Blender interface has troubles interfacing with custom properties that are arrays or directories. Use the scripting console to set it.
 
 TODO
 
+```python
+
+bpy.data.objects["part_hexelr"]["machines"] =
+[
+  {
+    "type": "Rocket", # Use the MachineRocket class
+
+    # Maximum used for Thrust and Efficiency factors defined later
+    "maxPressure": 200000,
+    "maxSignificantProximity": 1,
+    "maxHeat": 1770,
+
+    # Thrust or efficiency can vary 2 seconds after launch (not used)
+    "timePeriod": 2,
+    "loopTimePeriod": false,
+
+    "baseThrust": 1000,
+    "baseEfficiency": 300,
+
+    # Factors that affect thrust
+    "thrust": {
+      "throttle": [0, 4, 80, 100], # thrust = thrust * 100% at max throttle
+      "pressure": [100, 0], # thrust = thrust * 0% at max throttle
+      "proximity": [140, 100], # Increased thrust when close to the ground (this isn't that important, ignore it)
+
+      # The following are not entirely important
+      "dotAcceleration": [100],
+      "acceleration": [100],
+      "time": [100],
+      "mach": [100]
+    },
+    # Factors that affect efficiency
+    "efficiency": {
+      "pressure": [100, 50] # Reduced efficiency at higher pressures
+    }
+  }
+]
+```
+
 ### Exporting
 
- * Triangulate all meshes to properly export tangents, if you want normal maps
+ * Triangulate all meshes to properly export tangents for normal maps
  * Tick Export Extras
- * File extension must be .sturdy.gltf to be considered
- * Use separate files
- * Must be in a `bin/OSPData/*/Parts` folder to be considered
+ * Use glTF Separate
+ * File extension must be .sturdy.gltf
+ * Must be in a `bin/OSPData/*/Parts` folder
