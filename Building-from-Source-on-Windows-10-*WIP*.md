@@ -23,3 +23,40 @@ Next, hit configure. Something like this will show up, but highlighted in red...
 ![GUIContinued](https://user-images.githubusercontent.com/49174146/55489319-b567a200-55ff-11e9-8d9c-3c1c0000105f.png)
 
 Congratulations! you built our source code! Lets move on to opening in Visual Studio.
+
+Navigate to where you built your binaries, I am going to go to the OSPVSBuild folder.
+
+Inside you will find a OpenSpaceProgram.sln file, open it in Visual Studio 2017.
+
+It will look like this.
+
+![image](https://user-images.githubusercontent.com/49174146/55489532-142d1b80-5600-11e9-9788-1ae2c757c9c8.png)
+
+Next right click the "Solution 'OpenSpaceProgram'(5 Projects)" and click build. (ctrl+shift+b)
+
+As of writing this, we have a few errors that need to be attended to in the windows build, lets go through them.
+
+Delete the #include <Urho3D/Engine/Application.h> in PlanetWrenderer.h (it should be on line 10), this will fix a few errors but not all of them.
+
+Next, go to line 100 and paste this in place of whats there already:
+
+`UpdateRange(): m_start(Pow((int)2ul, (int)sizeof(buindex) * 8) - 1u), m_end(0)`
+
+It will then look like this:
+
+![image](https://user-images.githubusercontent.com/49174146/55489937-dda3d080-5600-11e9-81ec-14b42546af0d.png)
+
+
+Almost done!
+
+Finnaly, go to PlanetTerrain.cpp and add the following include:
+
+add #include <Urho3D/Core/Context.h> in PlanetTerrain.cpp
+
+It will now look like this:
+
+![image](https://user-images.githubusercontent.com/49174146/55490115-34a9a580-5601-11e9-934b-883ef56b1921.png)
+
+Go ahead and build the solution and now it should work!
+
+Thank you to ab4daa on the Urho3D forums for helping me out with the errors! ~Josh
