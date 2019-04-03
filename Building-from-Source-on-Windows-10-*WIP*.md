@@ -8,6 +8,4 @@ You should have to folders with Urho3D in it, the built one which you created fo
 
 Copy the CMake folder and paste it into the OSP source code folder. It will then look like this:
 
-![](https://imgur.com/mqVWT5W)
-
-![OSPSource](https://imgur.com/mqVWT5W)
+![OSPFolder](https://user-images.githubusercontent.com/49174146/55488788-b3e9aa00-55fe-11e9-8c3b-fa7f446a4b22.png)
