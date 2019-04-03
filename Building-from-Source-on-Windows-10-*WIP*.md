@@ -18,9 +18,15 @@ setup your "Where is the source Code" and "Where To build" so it looks like this
 
 ![CmakeGui](https://user-images.githubusercontent.com/49174146/55489075-42f6c200-55ff-11e9-88f1-bc80ae0437b0.png)
 
-Next, hit configure. Something like this will show up, but highlighted in red...THIS IS OK! Make sure all of the values have a check in the box and hit configure again and then hit generate, it will look like this. 
+Next, hit configure. Something like this will show up, but highlighted in red...THIS IS OK! 
 
-![GUIContinued](https://user-images.githubusercontent.com/49174146/55489319-b567a200-55ff-11e9-8d9c-3c1c0000105f.png)
+![image](https://user-images.githubusercontent.com/49174146/55516790-55dbb780-563c-11e9-8948-8161d9581bfa.png)
+
+Make sure all of the values have a check in the box WARNING URHO_PACKAGING MUST BE DISABLED!!!! 
+
+and hit configure again and then hit generate, it will look like this. 
+
+![image](https://user-images.githubusercontent.com/49174146/55516826-6db33b80-563c-11e9-9728-4b1da9e12396.png)
 
 Congratulations! you built our source code! Lets move on to opening in Visual Studio.
 
