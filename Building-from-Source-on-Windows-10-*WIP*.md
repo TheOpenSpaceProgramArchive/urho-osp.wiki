@@ -49,9 +49,9 @@ It will then look like this:
 
 Almost done!
 
-Finnaly, go to PlanetTerrain.cpp and add the following include:
+Finnaly, go to `PlanetTerrain.cpp` and add the following include:
 
-add #include <Urho3D/Core/Context.h> in PlanetTerrain.cpp
+add `#include <Urho3D/Core/Context.h>` in the top of PlanetTerrain.cpp
 
 It will now look like this:
 
