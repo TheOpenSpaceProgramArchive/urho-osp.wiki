@@ -4,8 +4,8 @@ First, Download the OSP source code and extract it to the directory of your choi
 
 You should have to folders with Urho3D in it, the built one which you created for the system variable, and the source code downloaded from their github. We want to use the source code folder, it will look like this. 
 
-[UrhoSource](https://imgur.com/tKqB9fU)
+![UrhoSource](https://imgur.com/tKqB9fU)
 
 Copy the CMake folder and paste it into the OSP source code folder. It will then look like this:
 
-[OSPSource](https://imgur.com/mqVWT5W)
+![OSPSource](https://imgur.com/mqVWT5W)
