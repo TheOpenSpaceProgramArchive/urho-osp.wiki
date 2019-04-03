@@ -57,6 +57,8 @@ It will now look like this:
 
 ![image](https://user-images.githubusercontent.com/49174146/55490115-34a9a580-5601-11e9-934b-883ef56b1921.png)
 
+Finnaly, right click the OSP folder and > "Set as startup project"
+
 Go ahead and build the solution and now it should work!
 
 Thank you to ab4daa on the Urho3D forums for helping me out with the errors! ~Josh
