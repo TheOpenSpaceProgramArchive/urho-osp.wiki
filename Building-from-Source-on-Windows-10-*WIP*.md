@@ -1,2 +1,11 @@
 First, you will need to have built or..."installed"...the Urho3D Game Engine on your PC/Laptop. Please follow this link: (https://github.com/urho3d/Urho3D/wiki/Setting-up-Urho3D-on-Windows-with-Visual-Studio) to the official build guide, its super helpful so do not skip anything.
 
+First, Download the OSP source code and extract it to the directory of your choice, I made a folder called OSPMaster and placed all the files(bin, src, tests, CMakeLists.txt, etc.) in there. 
+
+You should have to folders with Urho3D in it, the built one which you created for the system variable, and the source code downloaded from their github. We want to use the source code folder, it will look like this. 
+
+![UrhoSource](https://imgur.com/tKqB9fU)
+
+Copy the CMake folder and paste it into the OSP source code folder. It will then look like this:
+
+![OSPSource](https://imgur.com/mqVWT5W)
