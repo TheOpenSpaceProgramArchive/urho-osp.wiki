@@ -44,4 +44,4 @@ Next right click the "Solution 'OpenSpaceProgram'(5 Projects)" and click build. 
 
 Go ahead and build the solution and now it should work!
 
-Thank you to ab4daa on the Urho3D forums for helping me out with the errors! ~Josh
+Click F5 or click the Windows Debugger with the play button icon to play the game!
