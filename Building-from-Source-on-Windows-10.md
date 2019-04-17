@@ -2,7 +2,7 @@ First, you will need to have built or..."installed"...the Urho3D Game Engine on 
 
 First, Download the OSP source code and extract it to the directory of your choice, I made a folder called OSPMaster and placed all the files(bin, src, tests, CMakeLists.txt, etc.) in there. 
 
-You should have to folders with Urho3D in it, the built one which you created for the system variable, and the source code downloaded from their GitHub. We want to use the source code folder, it will look like this. 
+You should have two folders with Urho3D in it, the built one which you created for the system variable, and the source code downloaded from their GitHub. We want to use the source code folder, it will look like this. 
 
 ![Urho Folder](https://user-images.githubusercontent.com/49174146/55488861-d1b70f00-55fe-11e9-9021-6f03810db8a7.png)
 
