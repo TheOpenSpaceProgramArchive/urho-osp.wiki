@@ -1,9 +1,0 @@
-So far, the only code that defines a solar system in urho-osp is in `SystemOsp::debug_function("create_universe")` in OSP.cpp. SystemOsp is a singleton that is suppose to handle in-game functionality, and is initialized before loading starts. Create_universe is called when space is pressed in the construction scene. When called, an `Urho3D::Node` is created named "SolarSystem" that has an `osp::AstronomicalBody` component.
-
-AstronomicalBody inherits `osp::Satellite` which is a base class for anything orbiting or landed. AstronomicalBody differs by including planetary data, such as radius. SolarSystem is stored inside the "hidden scene" of SystemOsp.
-
-The hidden scene is inactive, does not experience any updates, not rendered, and has no physics. It is there to store information on the universe and also stores the prototypes for parts. The player should not be able to interact with it directly.
-
-Create_universe also adds an `osp::ActiveArea` component to the current scene. A scene with ActiveArea means that a part of the solar system is being projected there. ActiveArea has coordinates pointing to somewhere in the solar system. Any `osp::Satellite` that gets close enough to the ActiveArea will be loaded into its physics world, and the player will be able to interact with it. Floating origin, gravity acceleration, and other large universe related calculations is handled in this component. There can also be multiple Active Areas, being able to run separate crafts that are located far away, such as a first stage landing and an upper stage burning to orbit.
-
-The construction scene is just a typical Urho3D scene without anything special. Active Area turns it into a view of somewhere just above the planet. An `osp::PlanetTerrain` is also added by create_universe, which gets data from an AstronomicalBody to construct into physical objects in the active area (heavily WIP).
