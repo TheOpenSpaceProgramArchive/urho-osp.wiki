@@ -35,3 +35,11 @@ cd ../urho-osp
 cmake .
 make
 ```
+**7.** Play OSP 
+navigate to the bin folder and open up a terminal.
+```bash
+cd ../urho-osp/bin
+chmod +x OSP
+./osp
+```
+
