@@ -35,10 +35,10 @@ cd ../urho-osp
 cmake .
 make
 ```
-**7.** Play OSP
+**7.** Mark as executable and run.
 ```bash
 cd ../urho-osp/bin
 chmod +x OSP
-./osp
+./OSP
 ```
 
