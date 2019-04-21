@@ -6,6 +6,9 @@ Then: (https://github.com/urho3d/Urho3D/wiki/Setting-up-Urho3D-on-Windows-with-V
 
 These are the official build guide(s), its super helpful so do not skip anything.
 
+Before proceeding, please make sure that the URHO-3dHOME variables are set like in the below picture:
+![User_Variables](https://user-images.githubusercontent.com/49174146/56464527-c82cf580-63b9-11e9-8685-075c1160b69e.png)
+
 First, Download the OSP source code and extract it to the directory of your choice, I made a folder called OSPMaster and placed all the files(bin, src, tests, CMakeLists.txt, etc.) in there. 
 
 You should have two folders with Urho3D in it, the built one which you created for the system variable, and the source code downloaded from their GitHub. We want to use the source code folder, it will look like this. 
