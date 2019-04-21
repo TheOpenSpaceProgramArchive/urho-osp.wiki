@@ -45,11 +45,11 @@ Inside you will find a OpenSpaceProgram.sln file, open it in Visual Studio 2017.
 
 It will look like this.
 
-![image](https://user-images.githubusercontent.com/49174146/55489532-142d1b80-5600-11e9-9788-1ae2c757c9c8.png)
+![image](https://user-images.githubusercontent.com/49174146/56464704-61114000-63bd-11e9-81a1-e28cace6ee9d.png)
 
 Finally, right click the OSP folder and > "Set as startup project"
 
-Next right click the "Solution 'OpenSpaceProgram'(5 Projects)" and click build. (ctrl+shift+b)
+Next right click the "Solution 'OpenSpaceProgram'(4 Projects)" and click build. (ctrl+shift+b)
 
 Go ahead and build the solution and now it should work!
 
