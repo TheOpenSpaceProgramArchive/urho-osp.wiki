@@ -49,7 +49,9 @@ It will look like this.
 
 Finally, right click the OSP folder and > "Set as startup project"
 
-Next right click the "Solution 'OpenSpaceProgram'(4 Projects)" and click build. (ctrl+shift+b)
+Next right click the "Solution 'OpenSpaceProgram'(4 Projects)" and click build. (ctrl+shift+b)(as demonstrated below).
+
+![image](https://user-images.githubusercontent.com/49174146/56464733-1643f800-63be-11e9-94cb-08f32c675a5c.png)
 
 Go ahead and build the solution and now it should work!
 
