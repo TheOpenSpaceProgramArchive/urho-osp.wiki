@@ -19,6 +19,14 @@ Copy the CMake folder and paste it into the OSP source code folder. It will then
 
 ![OSPFolder](https://user-images.githubusercontent.com/49174146/55488788-b3e9aa00-55fe-11e9-8c3b-fa7f446a4b22.png)
 
+Now in CMakeLists.txt:
+Set the variable URHO3D_HOME to the build directory of your Urho3d engine, and URHO3D_SRC to the source directory.
+These can be the same folder, or different folders.
+
+If you don't set these variables, then CMake will pick them up from the URHO3D_HOME environment variable. Note: URHO3D_SRC is not a recognized environment variable.
+
+Set them with cmake on the command line like such: cmake ../my-source -DURHO3D_HOME=/path/to/urho/build/dir -DURHO3D_SRC=/path/to/urho/src
+
 Great, Now we need to build that code to a usable form, I am using VS 15 2017 for this. 
 
 Create a folder called OSPVS or something like that, then open up CMake GUI. 
