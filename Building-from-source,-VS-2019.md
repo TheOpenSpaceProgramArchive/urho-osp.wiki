@@ -5,7 +5,7 @@ Open VS 2019
 
 Choose to clone from a repository
 
-Choose the link of the Urho3D repository from Github by clicking the green button on the repository homepage
+Choose the link of the Urho3D repository from Github by clicking the green button on the repository homepage Or paste this link into the "repository" box: https://github.com/urho3d/Urho3D
 
 Choose an empty folder on your computer to store the Urho3D files
 
