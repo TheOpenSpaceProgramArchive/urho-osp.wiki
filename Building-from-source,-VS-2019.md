@@ -67,7 +67,7 @@ Click the green "+" on the left and select "x64-Release"
 
 **Scrolling up a little bit, find the heading "Command Arguments"**
 
-**Under "CMake Command Arguments", type "-DURHO3D_HOME= -DURHO3D_SRC="**
+**Under "CMake Command Arguments", type "`-DURHO3D_HOME= -DURHO3D_SRC=`"**
 
 **Immediately after the first equal sign, paste the location of URHO3D_HOME that you found above**
 
