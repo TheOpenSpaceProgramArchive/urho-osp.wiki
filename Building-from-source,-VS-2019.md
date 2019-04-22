@@ -72,7 +72,7 @@ In the menu bar at the top of the screen, select "Build", and choose "Build All"
 
 Wait for the build to finish
 
-To play, go to the top of the screen, and click the arrow on the `Select Startup Item...` button, select the OSP.exe (bin\OSP.exe) DO NOT select the one that says `(install)`
+To play, go to the top of the screen, and click the arrow on the `Select Startup Item...` button, select the `OSP.exe (bin\OSP.exe)` DO NOT select the one that says `(install)`
 
 Editing:
 
