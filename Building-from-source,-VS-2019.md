@@ -38,7 +38,7 @@ Open a new instance of VS 2019
 
 Choose to clone from a repository
 
-Choose the link of the urho-osp repository from Github by clicking the green button on the repository homepage
+Choose copy the link of the urho-osp repository `https://github.com/TheOpenSpaceProgram/urho-osp` and paste it into the repository location box.
 
 Choose an empty folder on your computer to store the urho-osp files
 
@@ -49,22 +49,36 @@ Change the build configuration by selecting "Manage Configurations" in the drop 
 
 Click the green "+" on the left and select "x64-Release"
 
-In the "CMakeSettings.json window, find the heading called "CMake Variables and Cache"
-    1. Click "Save and Generate CMake Cache to Load Variables" (errors may occur --- this is okay)
-    2. If the output below only generated a line or two of a response, click the same button again
-    3. Assign the value of URHO3D_SRC as the folder location of Urho3D used during the cloning of Urho3D from Github
-    4. Take note of the assigned location of URHO3D_HOME in the table (to be used shortly)
-    5. At the top right of the table of CMake values, click "Save to JSON"
-    6. Click "Save and Generate CMake Cache to Load Variables" again, and another time if there is little output
+**In the `CMakeSettings`.json window, find the heading called `CMake Variables and Cache`**
 
-G. Scrolling up a little bit, find the heading "Command Arguments"
-    1. Under "CMake Command Arguments", type "-DURHO3D_HOME= -DURHO3D_SRC="
-    2. Immediately after the first equal sign, paste the location of URHO3D_HOME that you found above
-    3. Immediately after the second equal sign, paste the folder location of the Urho3D files
-    4. Click "Save and Generate CMake Cache to Load Variables" again, and another time if there is little output
+**Click "Save and Generate CMake Cache to Load Variables" (errors may occur --- this is okay)**
 
-  H. In the menu bar at the top of the screen, select "Build", and choose "Build All"
-  I. Wait for the build to finish
-  J. In the output window of VS 2019 at the bottom of the screen, change "Show output from" to "Build"
-  K. Take note of the install path that ends in "OSP.exe"
-  L. Navigate to that path and you're all set! 
+**If the output below only generated a line or two of a response, click the same button again**
+
+**Assign the value of URHO3D_SRC as the folder location of Urho3D used during the cloning of Urho3D from Github**
+
+**Take note of the assigned location of URHO3D_HOME in the table (to be used shortly)**
+
+**At the top right of the table of CMake values, click "Save to JSON"**
+
+**Click "Save and Generate CMake Cache to Load Variables" again, and another time if there is little output**
+
+**Scrolling up a little bit, find the heading "Command Arguments"**
+
+**Under "CMake Command Arguments", type "-DURHO3D_HOME= -DURHO3D_SRC="**
+
+**Immediately after the first equal sign, paste the location of URHO3D_HOME that you found above**
+
+**Immediately after the second equal sign, paste the folder location of the Urho3D files**
+
+**Click "Save and Generate CMake Cache to Load Variables" again, and another time if there is little output**
+
+In the menu bar at the top of the screen, select "Build", and choose "Build All"
+
+Wait for the build to finish
+
+In the output window of VS 2019 at the bottom of the screen, change "Show output from" to "Build"
+
+Take note of the install path that ends in "OSP.exe"
+
+Navigate to that path and you're all set! 
