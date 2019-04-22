@@ -68,19 +68,13 @@ Click the green "+" on the left and select "x64-Release"
 
 **Click "Save and Generate CMake Cache to Load Variables" again, and another time if there is little output**
 
-**Scrolling up a little bit, find the heading "Command Arguments"**
-
-**Under "CMake Command Arguments", type "`-DURHO3D_HOME= -DURHO3D_SRC=`"**
-
-**Immediately after the first equal sign, paste the location of URHO3D_HOME that you found above**
-
-**Immediately after the second equal sign, paste the folder location of the Urho3D files**
-
-**Click "Save and Generate CMake Cache to Load Variables" again, and another time if there is little output**
-
 In the menu bar at the top of the screen, select "Build", and choose "Build All"
 
 Wait for the build to finish
+
+To play, go to the top of the screen, and click the arrow on the `Select Startup Item...` button, select the OSP.exe (bin\OSP.exe) DO NOT select the one that says `(install)`
+
+Editing:
 
 In the output window of VS 2019 at the bottom of the screen, change "Show output from" to "Build"
 
