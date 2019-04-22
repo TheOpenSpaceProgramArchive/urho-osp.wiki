@@ -33,6 +33,7 @@ Save this file (ctrl+s)
 
 **Wait for the build to finish**
 
+IMPORTANT!!!! Look in the CMakeSettings screen and scroll through the table and look for URHO3D_HOME, Copy that path, we need it later.
 
 II. Build OSP
 
@@ -59,7 +60,7 @@ Click the green "+" on the left and select "x64-Release"
 
 **Assign the value of URHO3D_SRC as the folder location of Urho3D used during the cloning of Urho3D from Github**
 
-**Take note of the assigned location of URHO3D_HOME in the table (to be used shortly)**
+**Now, Remember the path we copied from the URHO3D build steps? Paste that in URHO3D_HOME in the OSP cmake Table**
 
 **At the top right of the table of CMake values, click "Save to JSON"**
 
