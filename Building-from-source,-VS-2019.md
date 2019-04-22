@@ -17,6 +17,8 @@ Click the green "+" on the left and select "x64-Release"
 
 **In the "CMakeSettings.json window, find the heading called "CMake Variables and Cache"**
 
+Save this file (ctrl+s)
+
 **Click "Save and Generate CMake Cache to Load Variables" (errors may occur --- this is okay)**
 
 **If the output below only generated a line or two of a response, click the same button again**
