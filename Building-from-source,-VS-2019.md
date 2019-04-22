@@ -33,7 +33,9 @@ Save this file (ctrl+s)
 
 **Wait for the build to finish**
 
-IMPORTANT!!!! Look in the CMakeSettings screen and scroll through the table and look for URHO3D_HOME, Copy that path, we need it later.
+IMPORTANT!!!! Look in the CMakeSettings screen and scroll through the table and look for URHO3D_HOME, Copy that path, we need it later. Demonstrated Below:
+
+![Help](https://user-images.githubusercontent.com/49174146/56540583-216e6380-6537-11e9-8f5d-0f65ed5be3db.png)
 
 II. Build OSP
 
