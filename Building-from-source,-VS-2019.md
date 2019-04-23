@@ -73,11 +73,3 @@ In the menu bar at the top of the screen, select "Build", and choose "Build All"
 Wait for the build to finish
 
 To play, go to the top of the screen, and click the arrow on the `Select Startup Item...` button, select the `OSP.exe (bin\OSP.exe)` DO NOT select the one that says `(install)`
-
-Editing:
-
-In the output window of VS 2019 at the bottom of the screen, change "Show output from" to "Build"
-
-Take note of the install path that ends in "OSP.exe"
-
-Navigate to that path and you're all set! 
