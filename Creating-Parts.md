@@ -25,7 +25,7 @@ This model was slightly inspired by the XLR-11. It is made of multiple objects, 
 
 [[images/blender1.png]]
 
-Note: The direction of the cone empty here is incorrect as the cone actually points backwards.
+Correction: The direction of the cone empty here is incorrect as the cone actually points backwards.
 
 Add the following custom properties to the root empty. They should be self-explanatory:
 
@@ -52,7 +52,12 @@ Supported shapes:
  * cylinder
  * TODO 
 
-In Blender, create a cube empty and name it something that starts with "col_" (there's no cylinder empty unfortunately). Add the `shape` custom property if needed. The axis of a cylinder collider points up (Z), so it may help to parent a cylinder mesh to the empty to help visualise. Rotate, translate, and scale the cube empty into place, and make sure it's also parented to the root empty.
+1. Create a cube empty and name it something like "col_somethingCollider"
+2. Add the right `shape` custom property
+3. Rotate, translate, and scale the cube empty into place. For cylinders, make sure that Z points along the axis of the desired cylinder.
+4. Parented it to the root empty
+
+Note: Unfortunately, there is no cylinder empty for blender. It may help to parent a cylinder mesh to the empty to help visualize.
 
 [[images/blender5.png]]
 
