@@ -1,3 +1,5 @@
+this page is a text wall with no clear direction
+
 # Parts
 
 A convenient feature of urho-osp is that part data is stored in [glTF files](https://www.khronos.org/gltf/). The files have the extension sturdy.gltf. Parts can be created, edited, and viewed without the use of specialized software. For example, the .sturdy.gltf parts in `bin/OSPData/Default/Parts/*` can be dragged into online glTF viewers [like this](https://gltf-viewer.donmccurdy.com/). The "extras" categories of the glTF nodes are used for OSP specific data.
