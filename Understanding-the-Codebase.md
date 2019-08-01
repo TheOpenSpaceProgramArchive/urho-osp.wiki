@@ -49,7 +49,7 @@ AngelScript is used for non-intensive parts of the project, such as UI. Once `bi
 
 Pressing DO SOMETHING WITH ROCKETS creates a script object of CraftEditor.
 
-The editor scripts are located in 'bin/OSPData/Default/Scripts/CraftEditor/', CraftEditor.as containing the **`CraftEditor`** class. Through **`UIController`** (not important right now), **`CraftEditor`** implements **`ScriptObject`**, which means it can be added to nodes through an Urho3D **'ScriptInstance'**. When **`CraftEditor`** is added to the scene, it will automatically setup the UI and nodes required to edit spacecraft.
+The editor scripts are located in `bin/OSPData/Default/Scripts/CraftEditor/`, CraftEditor.as containing the **`CraftEditor`** class. Through **`UIController`** (not important right now), **`CraftEditor`** implements **`ScriptObject`**, which means it can be added to nodes through an Urho3D **`ScriptInstance`**. When **`CraftEditor`** is added to the scene, it will automatically setup the UI and nodes required to edit spacecraft.
 
 TODO: Editor needs its own page. just assume that the editor has a list of function pointers each known as "EditorFeatures"
 
@@ -71,5 +71,7 @@ CraftEditor.as contains an EditorFeature with the function `LunchTime`, bound to
 Handles lots of the beefy stuff. TODO
 
 ### ActiveArea
+
+`src/ActiveArea.cpp`
 
 An **`ActiveArea`** is a component that can be added to a Scene. A single Scene cannot represent an entire solar system, which can be billions of kilometers wide. **`ActiveArea`** acts like a small window into the large virtual universe defined elsewhere. **`ActiveArea`** handles floating origin, and should determine which objects are close enough to the viewer, so that they should appear on the scene. It should also be possible for the application to handle multiple **`ActiveArea`** instances (multiple far-away crafts active simultaneously).
