@@ -16,11 +16,12 @@ This wiki exists to explain how the code functions, so that this project can be 
 ### Gameplay
  * [Thar be keybindings here](Thar-be-keybindings-here)
 
-### Technical, Contributing, and Development
+### Contributing, and Development
  * [Tutorial - Creating Parts](Tutorial---Creating-Parts)
  * [Understanding the Codebase](Understanding-the-Codebase)
 
-
+### Technical
+ * [Dealing with a Large Universe](Dealing-with-a-Large-Universe)
 
 ## External Links
  * [OpenSpaceProgram Website](https://www.openspaceprogram.org)
