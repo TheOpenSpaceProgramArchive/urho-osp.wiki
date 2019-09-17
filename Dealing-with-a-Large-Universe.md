@@ -4,9 +4,9 @@ In the real world, our solar system is 4.5 billion kilometers in radius. Using m
 
 Why not make a coordinate system that can scale down to the quantum level, but also be able to span lightyears? Well this is a working solution, I guess.
 
-The universe is a n-ary tree, and the nodes are known as **`Satellite`** classes. Satellites can be anything like stars, planets, moons, spacecraft, asteroids, or even just a virtual reference frame. So there exists a root Satellite in the "center of the universe," that is the ancestor to all other Satellites. **All positions are relative their parent**, there is **no global space**. Coordinates are in signed 64 bit ints, scale defined by parent's "precision" factor (explained later). This system is separate from the game physics.
+The universe is a n-ary tree, and the nodes are known as **`Satellite`** classes. Satellites can be anything like stars, planets, moons, spacecraft, asteroids, or even just a virtual reference frame. So there exists a root Satellite in the "center of the universe," that is the ancestor to all other Satellites. **All positions are relative their parent**, there is **no global space**. Coordinates are in signed 64 bit ints, scale defined by parent's "precision" factor (explained later). This system is separate from the game physics and scene system.
 
-Simplified Satellite.h:
+_Simplified Satellite.h:_
 
 ```cpp
 class Satellite ...
@@ -23,6 +23,9 @@ protected:
     // Position will be relative to this
     // Will be null for the root
     WeakPtr<Satellite> m_parent;
+
+    // Pointers to Children that shouldn't spontaneously deallocate
+    Vector< UniquePtr<Satellite> > m_children;
 
     // How deep this satellite is in the tree, or number of direct ancestors
     // Root Satellite will be 0
