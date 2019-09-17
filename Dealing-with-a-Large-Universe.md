@@ -49,7 +49,7 @@ The `m_precision` value is an exponent to 2.
 
 | m_precision | int units | Meters |
 |-------------|-----------|--------|
-| -3          | 1         | 6      |
+| -3          | 1         | 8      |
 | -2          | 1         | 4      |
 | -1          | 1         | 2      |
 | 0           | 1         | 1      |
@@ -60,5 +60,7 @@ The `m_precision` value is an exponent to 2.
 | .. 10       | 1024      | 1      |
 
 (10 is the default value)
+
+Calculations for relative positions can be optimized with adding m_precisions together and bit shifts or something. 
 
 If you don't like this implementation then go to the Discord server and yell at Capital-Asterisk.
