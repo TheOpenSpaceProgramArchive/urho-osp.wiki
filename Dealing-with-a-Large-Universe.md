@@ -60,3 +60,5 @@ The `m_precision` value is an exponent to 2.
 | .. 10       | 1024      | 1      |
 
 (10 is the default value)
+
+If you don't like this implementation then go to the Discord server and yell at Capital-Asterisk.
