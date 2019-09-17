@@ -22,6 +22,7 @@ This wiki exists to explain how the code functions, so that this project can be 
 
 ### Technical
  * [Dealing with a Large Universe](Dealing-with-a-Large-Universe)
+ * [ActiveAreas Explained](ActiveAreas-Explained)
 
 ## External Links
  * [OpenSpaceProgram Website](https://www.openspaceprogram.org)
