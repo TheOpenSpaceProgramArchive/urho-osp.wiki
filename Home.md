@@ -17,7 +17,7 @@ This wiki exists to explain how the code functions, so that this project can be 
  * [Thar be keybindings here](Thar-be-keybindings-here)
 
 ### Contributing, and Development
- * [Tutorial - Creating Parts](Tutorial---Creating-Parts)
+ * [Creating Parts](Creating-Parts)
  * [Understanding the Codebase](Understanding-the-Codebase)
 
 ### Technical
