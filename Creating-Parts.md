@@ -23,6 +23,11 @@ This model was slightly inspired by the XLR-11. It is made of multiple objects, 
 [[images/blender0.png]]
 
 ## Make it recognisable by OSP
+
+Note: This might change soon, as part information may be moved into a separate config file
+
+Parts are recognized as any node in the root of the scene with a name prefixed with `part_`.
+
 1. Add an empty object, prefer the Arrows display type.
 2. Position the empty to the center of mass of the model.
 3. Rotate the empty so that -Y points forward, and Z points up (Y arrow going out of the nozzle).
@@ -51,7 +56,7 @@ As simple as that, this can now exported into a .sturdy.gltf file.
 
 When brought to life as an OSP::Entity, the object just falls through the ground.
 
-Colliders are defined by any node named with a prefix `col_`. Their transform is used, and shape specified by the `shape` custom property.
+Colliders are defined by any node (usually an empty) named with a prefix `col_`. Their transform is used, and shape specified by the `shape` custom property.
 
 Supported shapes:
  * cube
@@ -73,9 +78,38 @@ Using 4 identical cylinders, and 1 large cylinder.
 
 In-game with CollisionShapes drawn
 
+### Attachments
+
+These indicate where other parts can be attached to. This includes structural points only usable in the editor, as well as different kinds of docking ports, areas to attach a tether to, refueling booms, and whatever else might be implemented.
+
+Attachments are recognized as any node (usually an empty) named with a prefix `attach_`. Their behaviour is mainly determined by the "method" custom property.
+
+Note: The current urho-osp just ignores custom properties of attachments, the info below is just planned
+
+TODO: Need some custom properties to describe what resources an attachment can conduct such as fuel flow or whether crew can walk through it
+
+#### Point coupling method
+
+When you want some point of a part to join with another point on a different part, this is the way. Point attachments are made by setting "method" to "POINT". Their Z axis should point outwards from the surface like a normal, and their scale determines the radial size.
+
+TODO: Need some custom properties to describe what kind of point attachment the node is, such as flat surface or docking port.
+
+#### Bar coupling method (TODO)
+
+This may sound like a temporary name for anything in programming, but there's some meaning in it this time. Bar attachments are made by setting "method" to "BAR". The bar is a line between the empty's position, and the tip of its Z axis determined by scale. It describes beams, handles, or poles. Clasp attachments can be connected along it. Two bar attachments cannot be connected together, how would that even work?
+
+When you're doing EVA, you may need something to hold, or attach a hook to.
+
+#### Clasp coupling method (TODO)
+
+Clasp attachments attach to the sides of Bar attachments. When you look at space probes, such as the Voyager, it's common to see scientific instruments attached along some sort of bar. Also, antennas are often mounted on the sides of poles, just search "antenna pole mount" on google. This needs some work.
+
+
 ### Making it apply thrust
 
 [link to a page on machines goes here]
+
+Note: This might change soon, as part information may be moved into a separate config file
 
 Use a Machine class to add functionality to parts. They are defined under the the "machines" custom property.
 
